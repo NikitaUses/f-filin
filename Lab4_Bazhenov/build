@@ -1,0 +1,10 @@
+#!/usr/bin/bash
+
+as --32 boot.s -o boot.o
+
+ld -m elf_i386 \
+   -Ttext 0x7c00 \
+   --oformat binary \
+   -e _start \
+   boot.o \
+   -o boot.bin

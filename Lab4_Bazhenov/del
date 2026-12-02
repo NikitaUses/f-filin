@@ -1,0 +1,2 @@
+rm -f boot.bin
+rm -f boot.o
